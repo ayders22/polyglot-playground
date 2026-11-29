@@ -4,6 +4,12 @@ Rust, Python, C, C++ and more
 
 ## Commands
 
+The `<project>` is optional. Omit it to run the command on all projects, or pass a path under `playground/` to target one project. For example:
+
+```sh
+make test playground/thematic/concepts/hello-world
+```
+
 ### Clean
 
 ```sh
@@ -14,49 +20,40 @@ make clean-c
 make clean-cpp
 ```
 
-### Test
-
-```sh
-make test
-
-make test-rs
-make test-py
-make test-c
-make test-cpp
-
-make test-rs playground/thematic/concepts/hello-world
-make test-py playground/thematic/concepts/hello-world
-make test-c playground/thematic/concepts/hello-world
-make test-cpp playground/thematic/concepts/hello-world
-
-make test-cpp playground/language_specific/cpp/hello_world
-make bench-cpp playground/language_specific/cpp/hello_world
-```
-
 ### Format
 
 ```sh
-make format-rs
-make format-py
-make format-c
-make format-cpp
+make format-rs <project>
+make format-py <project>
+make format-c <project>
+make format-cpp <project>
+```
 
-make format-rs playground/thematic/concepts/hello-world
-make format-py playground/thematic/concepts/hello-world
-make format-c playground/thematic/concepts/hello-world
-make format-cpp playground/thematic/concepts/hello-world
+### Test
+
+```sh
+make test <project>
+make test-rs <project>
+make test-py <project>
+make test-c <project>
+make test-cpp <project>
 ```
 
 ### Lint
 
 ```sh
-make lint-rs
-make lint-py
-make lint-c
-make lint-cpp
+make lint-rs <project>
+make lint-py <project>
+make lint-c <project>
+make lint-cpp <project>
+```
 
-make lint-rs playground/thematic/concepts/hello-world
-make lint-py playground/thematic/design_patterns/factory_method
-make lint-c playground/thematic/concepts/hello-world
-make lint-cpp playground/language_specific/cpp/hello_world
+### Benchmark
+
+```sh
+make bench <project>
+make bench-rs <project>
+make bench-py <project>
+make bench-c <project>
+make bench-cpp <project>
 ```
